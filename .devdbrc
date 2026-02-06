@@ -1,0 +1,6 @@
+[
+  {
+    "type": "sqlite",
+    "path": "d:\\Programming\\my codes\\python\\Django\\social-auth\\db.sqlite3"
+  }
+]
